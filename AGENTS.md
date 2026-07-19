@@ -66,6 +66,20 @@ Runtime files are outside the repository:
 └── state/
 ```
 
+## Mac Studio handoff checkpoint
+
+- Handoff date: 2026-07-19 (Asia/Seoul).
+- Public GitHub remote (`PUBLIC` visibility):
+  `git@github.com:hypark5540/ai-stock-trading.git`.
+- Initial operational baseline: commit `f6822c7`.
+- A new Mac Studio session must verify the installed `bootstrap_only` service before
+  implementing trading-domain behavior.
+- The next authorized engineering scope is `internal_shadow`: market data plus
+  synthetic decisions/fills with zero KIS order calls. `kis_virtual` and live
+  trading remain unauthorized.
+- Use `docs/CODEX_CONTINUATION_PROMPT.md` as the ready-to-paste first prompt for a
+  new Codex terminal session.
+
 ## Start every Mac Studio session here
 
 ```bash
