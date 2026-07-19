@@ -1,0 +1,41 @@
+# Reconstructed from turtle-trading-automataion/.env.example at commit
+# 953810bd23aa85bceb43af801e369b121490762a. This is a current-survivor
+# universe, not a point-in-time KRX constituent history.
+benchmark:
+  ticker: "069500"
+  name: "KODEX 200"
+  market: "KOSPI"
+  yahoo_symbol: "069500.KS"
+  instrument_type: "ETF"
+
+securities:
+  - { ticker: "005930", name: "삼성전자", market: "KOSPI", yahoo_symbol: "005930.KS" }
+  - { ticker: "000660", name: "SK하이닉스", market: "KOSPI", yahoo_symbol: "000660.KS" }
+  - { ticker: "005380", name: "현대차", market: "KOSPI", yahoo_symbol: "005380.KS" }
+  - { ticker: "005490", name: "POSCO홀딩스", market: "KOSPI", yahoo_symbol: "005490.KS" }
+  - { ticker: "035420", name: "NAVER", market: "KOSPI", yahoo_symbol: "035420.KS" }
+  - { ticker: "051910", name: "LG화학", market: "KOSPI", yahoo_symbol: "051910.KS" }
+  - { ticker: "006400", name: "삼성SDI", market: "KOSPI", yahoo_symbol: "006400.KS" }
+  - { ticker: "003550", name: "LG", market: "KOSPI", yahoo_symbol: "003550.KS" }
+  - { ticker: "105560", name: "KB금융", market: "KOSPI", yahoo_symbol: "105560.KS" }
+  - { ticker: "055550", name: "신한지주", market: "KOSPI", yahoo_symbol: "055550.KS" }
+  - { ticker: "035720", name: "카카오", market: "KOSPI", yahoo_symbol: "035720.KS" }
+  - { ticker: "000270", name: "기아", market: "KOSPI", yahoo_symbol: "000270.KS" }
+  - { ticker: "068270", name: "셀트리온", market: "KOSPI", yahoo_symbol: "068270.KS" }
+  - { ticker: "028260", name: "삼성물산", market: "KOSPI", yahoo_symbol: "028260.KS" }
+  - { ticker: "012330", name: "현대모비스", market: "KOSPI", yahoo_symbol: "012330.KS" }
+  - { ticker: "066570", name: "LG전자", market: "KOSPI", yahoo_symbol: "066570.KS" }
+  - { ticker: "017670", name: "SK텔레콤", market: "KOSPI", yahoo_symbol: "017670.KS" }
+  - { ticker: "096770", name: "SK이노베이션", market: "KOSPI", yahoo_symbol: "096770.KS" }
+  - { ticker: "003490", name: "대한항공", market: "KOSPI", yahoo_symbol: "003490.KS" }
+  - { ticker: "010130", name: "고려아연", market: "KOSPI", yahoo_symbol: "010130.KS" }
+  - { ticker: "034730", name: "SK", market: "KOSPI", yahoo_symbol: "034730.KS" }
+  - { ticker: "036570", name: "엔씨소프트", market: "KOSPI", yahoo_symbol: "036570.KS" }
+  - { ticker: "032830", name: "삼성생명", market: "KOSPI", yahoo_symbol: "032830.KS" }
+  - { ticker: "011200", name: "HMM", market: "KOSPI", yahoo_symbol: "011200.KS" }
+  - { ticker: "009150", name: "삼성전기", market: "KOSPI", yahoo_symbol: "009150.KS" }
+  - { ticker: "018260", name: "삼성에스디에스", market: "KOSPI", yahoo_symbol: "018260.KS" }
+  - { ticker: "033780", name: "KT&G", market: "KOSPI", yahoo_symbol: "033780.KS" }
+  - { ticker: "015760", name: "한국전력", market: "KOSPI", yahoo_symbol: "015760.KS" }
+  - { ticker: "086790", name: "하나금융지주", market: "KOSPI", yahoo_symbol: "086790.KS" }
+  - { ticker: "009540", name: "HD한국조선해양", market: "KOSPI", yahoo_symbol: "009540.KS" }

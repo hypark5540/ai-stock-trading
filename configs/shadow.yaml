@@ -1,0 +1,10 @@
+shadow:
+  # Safety boundary for the Mac Studio bootstrap release. No strategy or broker
+  # adapter is imported while this mode is active.
+  mode: bootstrap_only
+  heartbeat_interval_seconds: 60
+  sqlite_busy_timeout_ms: 5000
+  slack:
+    enabled: false
+    webhook_env: KRX_SLACK_WEBHOOK_URL
+    notify_on_start: true

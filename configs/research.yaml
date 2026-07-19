@@ -1,0 +1,54 @@
+research:
+  start_date: "2021-07-19"
+  end_date: null
+  benchmark_ticker: "069500"
+  initial_capital_krw: 100000000
+  random_seed: 42
+  output_dir: "artifacts/latest"
+
+portfolio:
+  max_gross_exposure: 0.90
+  max_position_weight: 0.20
+  max_positions: 5
+  max_adv_participation: 0.01
+
+costs:
+  commission_bps_each_side: 1.5
+  slippage_bps_each_side: 5.0
+  # Total sell-side securities transaction burden. KOSPI totals include the
+  # applicable rural special tax. Values are effective-date parameters, not constants.
+  sell_tax_schedule:
+    - effective_from: "1900-01-01"
+      effective_to: "2022-12-31"
+      kospi_bps: 23.0
+      kosdaq_bps: 23.0
+    - effective_from: "2023-01-01"
+      effective_to: "2023-12-31"
+      kospi_bps: 20.0
+      kosdaq_bps: 20.0
+    - effective_from: "2024-01-01"
+      effective_to: "2024-12-31"
+      kospi_bps: 18.0
+      kosdaq_bps: 18.0
+    - effective_from: "2025-01-01"
+      effective_to: "2025-12-31"
+      kospi_bps: 15.0
+      kosdaq_bps: 15.0
+    - effective_from: "2026-01-01"
+      effective_to: null
+      kospi_bps: 20.0
+      kosdaq_bps: 20.0
+
+ml:
+  label_horizon_days: 5
+  label_cost_buffer: 0.003
+  min_train_days: 504
+  rolling_train_days: 756
+  refit_every_days: 21
+  embargo_days: 5
+  holdout_days: 252
+  probability_threshold: 0.52
+  max_iter: 120
+  learning_rate: 0.05
+  max_leaf_nodes: 15
+  l2_regularization: 1.0
