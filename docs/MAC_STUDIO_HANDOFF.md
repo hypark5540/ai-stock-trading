@@ -271,19 +271,19 @@ The purge form is destructive. Back up the runtime directory first.
 ## 12. Continue with Codex on the Mac Studio
 
 Start Codex from the repository root. A new session should automatically read
-`AGENTS.md`; if not, ask it to read these three files before making changes:
+`AGENTS.md`. The complete ready-to-paste continuation prompt is committed at
+`docs/CODEX_CONTINUATION_PROMPT.md`.
 
-```text
-AGENTS.md
-docs/MAC_STUDIO_HANDOFF.md
-docs/SHADOW_ARCHITECTURE.md
+```bash
+cat docs/CODEX_CONTINUATION_PROMPT.md
 ```
 
-A useful continuation request is:
+If the project memory is already loaded, the short form is:
 
 ```text
-AGENTS.md와 docs/MAC_STUDIO_HANDOFF.md를 읽고 shadow doctor/status/health를
-검증한 뒤, 라이브 주문 없이 internal_shadow 1단계 구현을 이어서 진행해줘.
+AGENTS.md와 docs/CODEX_CONTINUATION_PROMPT.md를 기준으로 bootstrap_only
+설치·doctor·health를 검증하고, KIS 호출 없이 internal_shadow 1단계를 이어서
+진행해줘.
 ```
 
 Do not copy chat memory, tokens, credentials, or local environment files between
